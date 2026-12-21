@@ -1,0 +1,10 @@
+{
+  "name": "Scratch 素材產生器",
+  "description": "一個使用 Gemini 2.5 的 Scratch 專案全方位素材生成器。可製作背景、動畫角色和角色語音。",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
